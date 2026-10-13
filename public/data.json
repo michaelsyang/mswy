@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-13T12:05:59.958799+00:00",
+  "generated_at": "2026-10-13T13:05:58.763665+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10093,15 +10093,15 @@
       "date": "2026-10-13",
       "day_name": "Tue",
       "short_date": "10/13",
-      "readiness": null,
+      "readiness": 15.0,
       "readiness_hrv_delta": null,
       "readiness_rhr_delta": null,
       "readiness_sleep_eff": null,
-      "readiness_training_load": null,
+      "readiness_training_load": 0.0,
       "readiness_contrib_hrv": null,
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
-      "readiness_contrib_load": null,
+      "readiness_contrib_load": 0.0,
       "sleep_hours": 1.6,
       "sleep_efficiency": 68.7,
       "sleep_deep_min": 5.839,
@@ -10146,15 +10146,15 @@
     "rhr_min": 72.0,
     "rhr_max": 82.0,
     "sleep_avg": 6.7,
-    "readiness_avg": 81.2,
-    "readiness_min": 41.0,
+    "readiness_avg": 79.0,
+    "readiness_min": 15.0,
     "readiness_max": 100.0,
     "steps_avg": 9104,
     "cardio_avg": 27
   },
   "anomalies": [
     {
-      "id": 836,
+      "id": 839,
       "date": "2026-10-13",
       "metric": "sleep_quality",
       "value": 94.58,
@@ -10162,7 +10162,7 @@
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-13T12:04:10.668347+00:00"
+      "detected_at": "2026-10-13T12:52:12.556762+00:00"
     },
     {
       "id": 832,
