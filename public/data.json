@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-14T11:05:58.682897+00:00",
+  "generated_at": "2026-10-14T12:05:59.639575+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10156,22 +10156,22 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": null,
-      "sleep_hours": 0.5,
-      "sleep_efficiency": 38.3,
-      "sleep_deep_min": 3.4244,
-      "sleep_rem_min": null,
-      "sleep_light_min": 27.5922,
+      "sleep_hours": 1.7,
+      "sleep_efficiency": 66.8,
+      "sleep_deep_min": 28.6175,
+      "sleep_rem_min": 14.0155,
+      "sleep_light_min": 58.1246,
       "sleep_awake_min": 50.0498,
       "sleep_start_pt": "01:21",
-      "sleep_end_pt": "02:42",
+      "sleep_end_pt": "03:52",
       "sleep_start_utc": "2026-10-14T08:21:43.137Z",
-      "sleep_end_utc": "2026-10-14T09:42:46.935Z",
-      "sleep_duration_min": 31.0166,
+      "sleep_end_utc": "2026-10-14T10:52:31.269Z",
+      "sleep_duration_min": 100.7576,
       "stage_summary": {
         "awake": 50.0498,
-        "light": 27.5922,
-        "deep": 3.4244,
-        "rem": null
+        "light": 58.1246,
+        "deep": 28.6175,
+        "rem": 14.0155
       },
       "data_quality": "statistical_outlier",
       "hrv": null,
@@ -10208,15 +10208,15 @@
   },
   "anomalies": [
     {
-      "id": 850,
+      "id": 854,
       "date": "2026-10-14",
       "metric": "sleep_quality",
-      "value": 31.0166,
+      "value": 100.7576,
       "baseline": null,
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-14T11:00:11.924908+00:00"
+      "detected_at": "2026-10-14T12:04:12.147526+00:00"
     },
     {
       "id": 846,
