@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-14T09:05:59.579099+00:00",
+  "generated_at": "2026-10-14T11:05:58.682897+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10156,19 +10156,24 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": null,
-      "sleep_hours": null,
-      "sleep_efficiency": null,
-      "sleep_deep_min": null,
+      "sleep_hours": 0.5,
+      "sleep_efficiency": 38.3,
+      "sleep_deep_min": 3.4244,
       "sleep_rem_min": null,
-      "sleep_light_min": null,
-      "sleep_awake_min": null,
-      "sleep_start_pt": null,
-      "sleep_end_pt": null,
-      "sleep_start_utc": null,
-      "sleep_end_utc": null,
-      "sleep_duration_min": null,
-      "stage_summary": {},
-      "data_quality": null,
+      "sleep_light_min": 27.5922,
+      "sleep_awake_min": 50.0498,
+      "sleep_start_pt": "01:21",
+      "sleep_end_pt": "02:42",
+      "sleep_start_utc": "2026-10-14T08:21:43.137Z",
+      "sleep_end_utc": "2026-10-14T09:42:46.935Z",
+      "sleep_duration_min": 31.0166,
+      "stage_summary": {
+        "awake": 50.0498,
+        "light": 27.5922,
+        "deep": 3.4244,
+        "rem": null
+      },
+      "data_quality": "statistical_outlier",
       "hrv": null,
       "rhr": null,
       "spo2_avg": null,
@@ -10202,6 +10207,17 @@
     "cardio_avg": 26
   },
   "anomalies": [
+    {
+      "id": 850,
+      "date": "2026-10-14",
+      "metric": "sleep_quality",
+      "value": 31.0166,
+      "baseline": null,
+      "deviation_pct": 100.0,
+      "severity": "warning",
+      "acknowledged": 0,
+      "detected_at": "2026-10-14T11:00:11.924908+00:00"
+    },
     {
       "id": 846,
       "date": "2026-10-13",
@@ -10410,17 +10426,6 @@
       "severity": "warning",
       "acknowledged": 0,
       "detected_at": "2026-08-26T02:09:54.266117+00:00"
-    },
-    {
-      "id": 591,
-      "date": "2026-08-22",
-      "metric": "hrv",
-      "value": 9.5,
-      "baseline": 9.55,
-      "deviation_pct": 0.5235602094240912,
-      "severity": "warning",
-      "acknowledged": 0,
-      "detected_at": "2026-08-21T22:48:57.640783+00:00"
     }
   ]
 }
