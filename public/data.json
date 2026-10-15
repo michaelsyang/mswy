@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-15T04:05:59.786789+00:00",
+  "generated_at": "2026-10-15T05:05:58.714877+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10179,11 +10179,11 @@
       "spo2_avg": 96.5,
       "spo2_min": 93.2,
       "spo2_max": 98.2,
-      "steps": 5567,
-      "active_kcal": 327.241803,
-      "cardio_min": 4.0,
-      "fat_burn_min": 15.0,
-      "distance_km": 3.41,
+      "steps": 7389,
+      "active_kcal": 543.006487,
+      "cardio_min": 36.0,
+      "fat_burn_min": 20.0,
+      "distance_km": 5.33,
       "floors": 0,
       "exercises": [
         {
@@ -10195,9 +10195,14 @@
           "type": "STRENGTH_TRAINING",
           "name": "Back-Safe Upper Body Strength & Effective Reps",
           "calories": 134.0
+        },
+        {
+          "type": "TREADMILL_WALK",
+          "name": "Treadmill walk",
+          "calories": 259.0
         }
       ],
-      "exercise_count": 2,
+      "exercise_count": 3,
       "hrv_cv": 5.9,
       "hrv_range_low": 18.7,
       "hrv_range_high": 39.4
@@ -10214,8 +10219,8 @@
     "readiness_avg": 81.6,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 9249,
-    "cardio_avg": 25
+    "steps_avg": 9310,
+    "cardio_avg": 27
   },
   "anomalies": [
     {
