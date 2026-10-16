@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-16T19:05:58.700211+00:00",
+  "generated_at": "2026-10-16T20:06:00.665978+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10265,14 +10265,14 @@
       "date": "2026-10-16",
       "day_name": "Fri",
       "short_date": "10/16",
-      "readiness": 47.0,
-      "readiness_hrv_delta": null,
-      "readiness_rhr_delta": -5.285714285714292,
-      "readiness_sleep_eff": null,
+      "readiness": 100.0,
+      "readiness_hrv_delta": 7.425851107143985,
+      "readiness_rhr_delta": -4.285714285714292,
+      "readiness_sleep_eff": 96.25935162094763,
       "readiness_training_load": 427.0,
-      "readiness_contrib_hrv": null,
+      "readiness_contrib_hrv": 14.851702214287968,
       "readiness_contrib_rhr": 7.0,
-      "readiness_contrib_sleep": null,
+      "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 6.4,
       "sleep_efficiency": 96.3,
@@ -10297,14 +10297,20 @@
       "spo2_avg": 96.7,
       "spo2_min": 94.4,
       "spo2_max": 99.8,
-      "steps": 1770,
-      "active_kcal": 80.504176,
+      "steps": 1998,
+      "active_kcal": 83.20264,
       "cardio_min": 0,
       "fat_burn_min": 4.0,
-      "distance_km": 0.88,
+      "distance_km": 1.01,
       "floors": 0,
-      "exercises": [],
-      "exercise_count": 0,
+      "exercises": [
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": null
+        }
+      ],
+      "exercise_count": 1,
       "hrv_cv": 5.8,
       "hrv_range_low": 18.7,
       "hrv_range_high": 40.099
@@ -10318,10 +10324,10 @@
     "rhr_min": 71.0,
     "rhr_max": 82.0,
     "sleep_avg": 6.7,
-    "readiness_avg": 79.8,
+    "readiness_avg": 81.6,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 9316,
+    "steps_avg": 9323,
     "cardio_avg": 28
   },
   "anomalies": [
