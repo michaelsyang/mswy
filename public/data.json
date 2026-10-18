@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-17T23:05:58.674340+00:00",
+  "generated_at": "2026-10-18T00:05:59.036071+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10356,14 +10356,20 @@
       "spo2_avg": 96.2,
       "spo2_min": 92.9,
       "spo2_max": 99.3,
-      "steps": 2786,
-      "active_kcal": 142.343976,
-      "cardio_min": 2.0,
-      "fat_burn_min": 5.0,
-      "distance_km": 2.02,
+      "steps": 7253,
+      "active_kcal": 432.811756,
+      "cardio_min": 48.0,
+      "fat_burn_min": 11.0,
+      "distance_km": 6.32,
       "floors": 0,
-      "exercises": [],
-      "exercise_count": 0,
+      "exercises": [
+        {
+          "type": "STRENGTH_TRAINING",
+          "name": "Back-Safe Recovery & Walk-Jog Flow",
+          "calories": 450.0
+        }
+      ],
+      "exercise_count": 1,
       "hrv_cv": 9.7,
       "hrv_range_low": 14.9,
       "hrv_range_high": 40.099
@@ -10380,12 +10386,12 @@
     "readiness_avg": 80.6,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 8914,
-    "cardio_avg": 27
+    "steps_avg": 9063,
+    "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 907,
+      "id": 911,
       "date": "2026-10-17",
       "metric": "hrv",
       "value": 14.9,
@@ -10393,7 +10399,7 @@
       "deviation_pct": 21.57894736842105,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-17T23:01:16.260534+00:00"
+      "detected_at": "2026-10-18T00:05:11.536322+00:00"
     },
     {
       "id": 875,
