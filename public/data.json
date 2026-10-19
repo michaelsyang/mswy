@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-18T23:05:58.788774+00:00",
+  "generated_at": "2026-10-19T00:05:58.853767+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10402,22 +10402,22 @@
       "readiness_contrib_rhr": 2.5714285714285836,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 7.7,
-      "sleep_efficiency": 94.5,
-      "sleep_deep_min": 83.0,
-      "sleep_rem_min": 128.0,
-      "sleep_light_min": 253.0,
-      "sleep_awake_min": 27.0,
-      "sleep_start_pt": "06:34",
-      "sleep_end_pt": "14:45",
-      "sleep_start_utc": "2026-10-18T13:34:00Z",
-      "sleep_end_utc": "2026-10-18T21:45:00Z",
-      "sleep_duration_min": 464.0,
+      "sleep_hours": 7.8,
+      "sleep_efficiency": 91.6,
+      "sleep_deep_min": 48.0576,
+      "sleep_rem_min": 123.5182,
+      "sleep_light_min": 295.1094,
+      "sleep_awake_min": 42.912,
+      "sleep_start_pt": "06:17",
+      "sleep_end_pt": "14:46",
+      "sleep_start_utc": "2026-10-18T13:17:20.847Z",
+      "sleep_end_utc": "2026-10-18T21:46:55.828Z",
+      "sleep_duration_min": 466.6852,
       "stage_summary": {
-        "awake": 27.0,
-        "light": 253.0,
-        "deep": 83.0,
-        "rem": 128.0
+        "awake": 42.912,
+        "light": 295.1094,
+        "deep": 48.0576,
+        "rem": 123.5182
       },
       "data_quality": null,
       "hrv": 14.6,
@@ -10425,11 +10425,11 @@
       "spo2_avg": 95.8,
       "spo2_min": 92.1,
       "spo2_max": 98.4,
-      "steps": 8895,
-      "active_kcal": 429.821568,
+      "steps": 9521,
+      "active_kcal": 465.866016,
       "cardio_min": 0,
       "fat_burn_min": 24.0,
-      "distance_km": 4.98,
+      "distance_km": 5.41,
       "floors": 0,
       "exercises": [
         {
@@ -10460,12 +10460,12 @@
     "readiness_avg": 79.1,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 9402,
+    "steps_avg": 9423,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 941,
+      "id": 945,
       "date": "2026-10-18",
       "metric": "hrv",
       "value": 14.6,
@@ -10473,7 +10473,7 @@
       "deviation_pct": 2.013422818791951,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-18T23:01:18.428228+00:00"
+      "detected_at": "2026-10-19T00:05:11.358234+00:00"
     },
     {
       "id": 936,
