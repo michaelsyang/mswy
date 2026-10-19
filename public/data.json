@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-19T00:05:58.853767+00:00",
+  "generated_at": "2026-10-19T01:05:58.757031+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10393,14 +10393,14 @@
       "date": "2026-10-18",
       "day_name": "Sun",
       "short_date": "10/18",
-      "readiness": 43.0,
-      "readiness_hrv_delta": null,
-      "readiness_rhr_delta": -1.2857142857142918,
-      "readiness_sleep_eff": null,
+      "readiness": 59.0,
+      "readiness_hrv_delta": -47.55585660478053,
+      "readiness_rhr_delta": 0.7142857142857082,
+      "readiness_sleep_eff": 91.5792315970339,
       "readiness_training_load": 450.0,
-      "readiness_contrib_hrv": null,
-      "readiness_contrib_rhr": 2.5714285714285836,
-      "readiness_contrib_sleep": null,
+      "readiness_contrib_hrv": -20.0,
+      "readiness_contrib_rhr": -1.4285714285714164,
+      "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 7.8,
       "sleep_efficiency": 91.6,
@@ -10425,11 +10425,11 @@
       "spo2_avg": 95.8,
       "spo2_min": 92.1,
       "spo2_max": 98.4,
-      "steps": 9521,
-      "active_kcal": 465.866016,
+      "steps": 9715,
+      "active_kcal": 477.843168,
       "cardio_min": 0,
       "fat_burn_min": 24.0,
-      "distance_km": 5.41,
+      "distance_km": 5.55,
       "floors": 0,
       "exercises": [
         {
@@ -10457,15 +10457,15 @@
     "rhr_min": 71.0,
     "rhr_max": 82.0,
     "sleep_avg": 6.8,
-    "readiness_avg": 79.1,
+    "readiness_avg": 79.7,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 9423,
+    "steps_avg": 9429,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 945,
+      "id": 948,
       "date": "2026-10-18",
       "metric": "hrv",
       "value": 14.6,
@@ -10473,7 +10473,7 @@
       "deviation_pct": 2.013422818791951,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-19T00:05:11.358234+00:00"
+      "detected_at": "2026-10-19T00:53:11.751109+00:00"
     },
     {
       "id": 936,
