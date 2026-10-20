@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-20T03:05:58.871541+00:00",
+  "generated_at": "2026-10-20T04:05:59.912508+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10430,7 +10430,7 @@
       "cardio_min": 0,
       "fat_burn_min": 24.0,
       "distance_km": 6.98,
-      "floors": 13.0,
+      "floors": 14.0,
       "exercises": [
         {
           "type": "WALKING",
@@ -10489,20 +10489,30 @@
       "spo2_avg": 95.9,
       "spo2_min": 91.8,
       "spo2_max": 99.9,
-      "steps": 5202,
-      "active_kcal": 255.700896,
-      "cardio_min": 0,
-      "fat_burn_min": 2.0,
-      "distance_km": 3.42,
+      "steps": 8817,
+      "active_kcal": 556.033632,
+      "cardio_min": 20.0,
+      "fat_burn_min": 20.0,
+      "distance_km": 6.75,
       "floors": 0,
       "exercises": [
         {
           "type": "WALKING",
           "name": "Walk",
           "calories": null
+        },
+        {
+          "type": "STRENGTH_TRAINING",
+          "name": "Chest-Supported Upper Body Hypertrophy Circuit",
+          "calories": 132.0
+        },
+        {
+          "type": "TREADMILL",
+          "name": "Treadmill run",
+          "calories": 196.0
         }
       ],
-      "exercise_count": 1,
+      "exercise_count": 3,
       "hrv_cv": 12.0,
       "hrv_range_low": 14.6,
       "hrv_range_high": 40.099
@@ -10519,7 +10529,7 @@
     "readiness_avg": 80.0,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 9377,
+    "steps_avg": 9497,
     "cardio_avg": 28
   },
   "anomalies": [
