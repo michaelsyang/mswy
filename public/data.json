@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-21T09:05:58.672906+00:00",
+  "generated_at": "2026-10-21T11:05:58.647359+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10631,7 +10631,7 @@
       "active_kcal": 21.151128,
       "cardio_min": 0,
       "fat_burn_min": 5.0,
-      "distance_km": 0.06,
+      "distance_km": 0.09,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
