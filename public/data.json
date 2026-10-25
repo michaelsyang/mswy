@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-25T19:05:59.384970+00:00",
+  "generated_at": "2026-10-25T20:05:59.961920+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10856,14 +10856,14 @@
       "date": "2026-10-25",
       "day_name": "Sun",
       "short_date": "10/25",
-      "readiness": 25.0,
-      "readiness_hrv_delta": null,
+      "readiness": 45.0,
+      "readiness_hrv_delta": -56.84791436053166,
       "readiness_rhr_delta": 5.142857142857139,
-      "readiness_sleep_eff": null,
+      "readiness_sleep_eff": 92.47311827956989,
       "readiness_training_load": 1003.0,
-      "readiness_contrib_hrv": null,
+      "readiness_contrib_hrv": -20.0,
       "readiness_contrib_rhr": -10.285714285714278,
-      "readiness_contrib_sleep": null,
+      "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": -5.03,
       "sleep_hours": 4.3,
       "sleep_efficiency": 92.5,
@@ -10909,15 +10909,15 @@
     "rhr_min": 71.0,
     "rhr_max": 82.0,
     "sleep_avg": 6.7,
-    "readiness_avg": 77.6,
-    "readiness_min": 25.0,
+    "readiness_avg": 78.2,
+    "readiness_min": 41.0,
     "readiness_max": 100.0,
     "steps_avg": 9687,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 998,
+      "id": 1001,
       "date": "2026-10-25",
       "metric": "hrv",
       "value": 11.5,
@@ -10925,7 +10925,7 @@
       "deviation_pct": 21.232876712328768,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-10-25T19:03:10.005321+00:00"
+      "detected_at": "2026-10-25T19:51:08.713746+00:00"
     },
     {
       "id": 988,
