@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-27T19:05:58.751236+00:00",
+  "generated_at": "2026-10-27T20:05:59.818615+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -10975,9 +10975,9 @@
       "day_name": "Tue",
       "short_date": "10/27",
       "readiness": 97.0,
-      "readiness_hrv_delta": 50.39883437346151,
+      "readiness_hrv_delta": 51.394853144146694,
       "readiness_rhr_delta": 1.2857142857142918,
-      "readiness_sleep_eff": 98.24046920821115,
+      "readiness_sleep_eff": 92.04328503198106,
       "readiness_training_load": 464.0,
       "readiness_contrib_hrv": 20.0,
       "readiness_contrib_rhr": -2.5714285714285836,
