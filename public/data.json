@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T04:05:59.168690+00:00",
+  "generated_at": "2026-10-29T05:05:58.778911+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11011,7 +11011,7 @@
       "cardio_min": 36.0,
       "fat_burn_min": 14.0,
       "distance_km": 5.63,
-      "floors": 9.0,
+      "floors": 10.0,
       "exercises": [
         {
           "type": "TREADMILL",
@@ -11065,20 +11065,30 @@
       "spo2_avg": 93.8,
       "spo2_min": 90.2,
       "spo2_max": 97.9,
-      "steps": 4493,
-      "active_kcal": 216.127764,
-      "cardio_min": 0,
-      "fat_burn_min": 4.0,
-      "distance_km": 2.75,
+      "steps": 8257,
+      "active_kcal": 478.33596800000004,
+      "cardio_min": 16.0,
+      "fat_burn_min": 13.0,
+      "distance_km": 6.87,
       "floors": 0,
       "exercises": [
         {
           "type": "WALKING",
           "name": "Walk",
           "calories": null
+        },
+        {
+          "type": "STRENGTH_TRAINING",
+          "name": "Upper Body Hypertrophy & Hip Stability Superset Circuit",
+          "calories": 116.0
+        },
+        {
+          "type": "TREADMILL",
+          "name": "Treadmill run",
+          "calories": 249.0
         }
       ],
-      "exercise_count": 1,
+      "exercise_count": 3,
       "hrv_cv": 11.9,
       "hrv_range_low": 13.35,
       "hrv_range_high": 40.099
@@ -11095,8 +11105,8 @@
     "readiness_avg": 82.2,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 8865,
-    "cardio_avg": 33
+    "steps_avg": 8990,
+    "cardio_avg": 32
   },
   "anomalies": [
     {
