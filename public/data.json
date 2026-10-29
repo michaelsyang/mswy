@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T15:05:58.675862+00:00",
+  "generated_at": "2026-10-29T17:05:58.731607+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11106,22 +11106,22 @@
       "readiness_contrib_rhr": -4.142857142857139,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 3.4,
-      "sleep_efficiency": 84.9,
-      "sleep_deep_min": 43.2097,
-      "sleep_rem_min": 27.6941,
-      "sleep_light_min": 131.983,
+      "sleep_hours": 4.4,
+      "sleep_efficiency": 87.9,
+      "sleep_deep_min": 46.7131,
+      "sleep_rem_min": 66.8221,
+      "sleep_light_min": 149.0788,
       "sleep_awake_min": 36.0358,
       "sleep_start_pt": "03:34",
-      "sleep_end_pt": "07:32",
+      "sleep_end_pt": "08:32",
       "sleep_start_utc": "2026-10-29T10:34:03.596Z",
-      "sleep_end_utc": "2026-10-29T14:32:58.501Z",
-      "sleep_duration_min": 202.8868,
+      "sleep_end_utc": "2026-10-29T15:32:42.022Z",
+      "sleep_duration_min": 262.614,
       "stage_summary": {
         "awake": 36.0358,
-        "light": 131.983,
-        "deep": 43.2097,
-        "rem": 27.6941
+        "light": 149.0788,
+        "deep": 46.7131,
+        "rem": 66.8221
       },
       "data_quality": null,
       "hrv": 23.8,
