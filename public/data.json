@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T22:05:58.722784+00:00",
+  "generated_at": "2026-11-01T23:05:58.782356+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11279,18 +11279,18 @@
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 6.0,
-      "sleep_efficiency": 80.9,
+      "sleep_efficiency": 71.4,
       "sleep_deep_min": 46.8819,
       "sleep_rem_min": 105.6102,
       "sleep_light_min": 207.5758,
-      "sleep_awake_min": 85.0203,
+      "sleep_awake_min": 144.3793,
       "sleep_start_pt": "04:37",
-      "sleep_end_pt": "12:03",
+      "sleep_end_pt": "13:02",
       "sleep_start_utc": "2026-11-01T12:37:56.828Z",
-      "sleep_end_utc": "2026-11-01T20:03:01.269Z",
+      "sleep_end_utc": "2026-11-01T21:02:22.674Z",
       "sleep_duration_min": 360.0679,
       "stage_summary": {
-        "awake": 85.0203,
+        "awake": 144.3793,
         "light": 207.5758,
         "deep": 46.8819,
         "rem": 105.6102
@@ -11301,11 +11301,11 @@
       "spo2_avg": 96.8,
       "spo2_min": 94.1,
       "spo2_max": 99.0,
-      "steps": 1948,
-      "active_kcal": 92.465244,
+      "steps": 2087,
+      "active_kcal": 95.368742,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 1.07,
+      "distance_km": 1.11,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11325,7 +11325,7 @@
     "readiness_avg": 78.1,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 8572,
+    "steps_avg": 8577,
     "cardio_avg": 31
   },
   "anomalies": [
