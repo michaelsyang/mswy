@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T11:05:59.237875+00:00",
+  "generated_at": "2026-11-01T12:05:59.919077+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11296,11 +11296,11 @@
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 773,
-      "active_kcal": 47.349352,
+      "steps": 1284,
+      "active_kcal": 56.506538,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 0.48,
+      "distance_km": 0.64,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11320,12 +11320,12 @@
     "readiness_avg": 79.1,
     "readiness_min": 41.0,
     "readiness_max": 100.0,
-    "steps_avg": 8533,
+    "steps_avg": 8550,
     "cardio_avg": 31
   },
   "anomalies": [
     {
-      "id": 1096,
+      "id": 1100,
       "date": "2026-11-01",
       "metric": "sleep_quality",
       "value": 23.0,
@@ -11333,7 +11333,7 @@
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-01T10:51:10.140112+00:00"
+      "detected_at": "2026-11-01T11:55:08.485153+00:00"
     },
     {
       "id": 1081,
