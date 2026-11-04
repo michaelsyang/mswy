@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T05:05:59.740688+00:00",
+  "generated_at": "2026-11-04T06:05:58.742764+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11419,11 +11419,11 @@
       "spo2_avg": 97.4,
       "spo2_min": 96.6,
       "spo2_max": 98.2,
-      "steps": 6792,
-      "active_kcal": 354.338429,
+      "steps": 6806,
+      "active_kcal": 355.231813,
       "cardio_min": 0,
       "fat_burn_min": 7.0,
-      "distance_km": 4.71,
+      "distance_km": 4.72,
       "floors": 0,
       "exercises": [
         {
