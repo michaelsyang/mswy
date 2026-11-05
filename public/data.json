@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-05T08:06:00.911100+00:00",
+  "generated_at": "2026-11-05T09:05:58.783138+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11478,11 +11478,11 @@
       "spo2_avg": 96.8,
       "spo2_min": 94.5,
       "spo2_max": 98.1,
-      "steps": 5249,
-      "active_kcal": 258.411322,
+      "steps": 5274,
+      "active_kcal": 259.974744,
       "cardio_min": 0,
       "fat_burn_min": 3.0,
-      "distance_km": 3.07,
+      "distance_km": 3.09,
       "floors": 0,
       "exercises": [
         {
@@ -11532,11 +11532,11 @@
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 0,
-      "active_kcal": 0,
+      "steps": 43,
+      "active_kcal": 1.3400760000000003,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 0.0,
+      "distance_km": 0.02,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11556,7 +11556,7 @@
     "readiness_avg": 79.8,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7885,
+    "steps_avg": 7887,
     "cardio_avg": 30
   },
   "anomalies": [
