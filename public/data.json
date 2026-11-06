@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-06T22:05:58.937409+00:00",
+  "generated_at": "2026-11-06T23:05:58.753975+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11591,11 +11591,11 @@
       "spo2_avg": 96.9,
       "spo2_min": 94.6,
       "spo2_max": 98.9,
-      "steps": 1563,
+      "steps": 1836,
       "active_kcal": 107.429426,
       "cardio_min": 0,
       "fat_burn_min": 4.0,
-      "distance_km": 1.13,
+      "distance_km": 1.24,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11615,7 +11615,7 @@
     "readiness_avg": 80.5,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7648,
+    "steps_avg": 7658,
     "cardio_avg": 28
   },
   "anomalies": [
