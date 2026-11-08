@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T20:05:58.983952+00:00",
+  "generated_at": "2026-11-08T21:05:58.781236+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11644,7 +11644,7 @@
       "cardio_min": 40.0,
       "fat_burn_min": 31.0,
       "distance_km": 5.88,
-      "floors": 0,
+      "floors": 9.0,
       "exercises": [
         {
           "type": "WALKING",
@@ -11671,14 +11671,14 @@
       "date": "2026-11-08",
       "day_name": "Sun",
       "short_date": "11/8",
-      "readiness": 47.0,
-      "readiness_hrv_delta": null,
-      "readiness_rhr_delta": -4.214285714285708,
-      "readiness_sleep_eff": null,
+      "readiness": 75.0,
+      "readiness_hrv_delta": -4.6099290780142,
+      "readiness_rhr_delta": -2.214285714285708,
+      "readiness_sleep_eff": 96.58703071672356,
       "readiness_training_load": 359.0,
-      "readiness_contrib_hrv": null,
-      "readiness_contrib_rhr": 7.0,
-      "readiness_contrib_sleep": null,
+      "readiness_contrib_hrv": -9.2198581560284,
+      "readiness_contrib_rhr": 4.428571428571416,
+      "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 4.7,
       "sleep_efficiency": 96.6,
@@ -11703,11 +11703,11 @@
       "spo2_avg": 96.9,
       "spo2_min": 94.8,
       "spo2_max": 98.3,
-      "steps": 128,
-      "active_kcal": 7.593764,
-      "cardio_min": 0,
-      "fat_burn_min": 0,
-      "distance_km": 0.1,
+      "steps": 1255,
+      "active_kcal": 71.135701,
+      "cardio_min": 2.0,
+      "fat_burn_min": 3.0,
+      "distance_km": 0.9,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11724,11 +11724,11 @@
     "rhr_min": 71.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.6,
-    "readiness_avg": 77.9,
+    "readiness_avg": 78.8,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7622,
-    "cardio_avg": 31
+    "steps_avg": 7660,
+    "cardio_avg": 29
   },
   "anomalies": [
     {
