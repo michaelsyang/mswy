@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T21:05:58.833044+00:00",
+  "generated_at": "2026-11-09T22:05:58.875326+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11801,7 +11801,7 @@
   },
   "anomalies": [
     {
-      "id": 1230,
+      "id": 1233,
       "date": "2026-11-09",
       "metric": "sleep_efficiency",
       "value": 80.0,
@@ -11809,7 +11809,7 @@
       "deviation_pct": 0.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-09T21:02:10.134925+00:00"
+      "detected_at": "2026-11-09T21:50:09.796531+00:00"
     },
     {
       "id": 1223,
