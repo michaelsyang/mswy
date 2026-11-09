@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T03:05:58.815329+00:00",
+  "generated_at": "2026-11-09T04:06:00.860670+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11703,11 +11703,11 @@
       "spo2_avg": 96.9,
       "spo2_min": 94.8,
       "spo2_max": 98.3,
-      "steps": 4680,
-      "active_kcal": 312.237708,
-      "cardio_min": 14.0,
-      "fat_burn_min": 9.0,
-      "distance_km": 3.08,
+      "steps": 6444,
+      "active_kcal": 425.250784,
+      "cardio_min": 26.0,
+      "fat_burn_min": 14.0,
+      "distance_km": 4.7,
       "floors": 0,
       "exercises": [
         {
@@ -11724,9 +11724,14 @@
           "type": "WORKOUT",
           "name": "Workout",
           "calories": 134.0
+        },
+        {
+          "type": "TREADMILL",
+          "name": "Treadmill run",
+          "calories": 100.0
         }
       ],
-      "exercise_count": 3,
+      "exercise_count": 4,
       "hrv_cv": 9.7,
       "hrv_range_low": 13.35,
       "hrv_range_high": 44.5
@@ -11743,12 +11748,12 @@
     "readiness_avg": 78.2,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7774,
+    "steps_avg": 7833,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 1176,
+      "id": 1180,
       "date": "2026-11-08",
       "metric": "sleep_quality",
       "value": 21.0,
@@ -11756,7 +11761,7 @@
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-09T02:54:09.331333+00:00"
+      "detected_at": "2026-11-09T03:58:09.339095+00:00"
     },
     {
       "id": 1159,
