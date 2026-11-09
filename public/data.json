@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T01:05:59.534968+00:00",
+  "generated_at": "2026-11-09T02:05:59.919645+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11671,28 +11671,28 @@
       "date": "2026-11-08",
       "day_name": "Sun",
       "short_date": "11/8",
-      "readiness": 75.0,
+      "readiness": 56.0,
       "readiness_hrv_delta": -4.6099290780142,
       "readiness_rhr_delta": -2.214285714285708,
-      "readiness_sleep_eff": 96.58703071672356,
+      "readiness_sleep_eff": 70.42667937159712,
       "readiness_training_load": 359.0,
       "readiness_contrib_hrv": -9.2198581560284,
       "readiness_contrib_rhr": 4.428571428571416,
-      "readiness_contrib_sleep": 0.0,
+      "readiness_contrib_sleep": -19.431094171203842,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 4.8,
-      "sleep_efficiency": 72.1,
+      "sleep_efficiency": 70.4,
       "sleep_deep_min": 68.074,
       "sleep_rem_min": 81.5343,
       "sleep_light_min": 137.1628,
-      "sleep_awake_min": 111.1108,
+      "sleep_awake_min": 120.4199,
       "sleep_start_pt": "04:54",
-      "sleep_end_pt": "11:32",
+      "sleep_end_pt": "11:41",
       "sleep_start_utc": "2026-11-08T12:54:42.197Z",
-      "sleep_end_utc": "2026-11-08T19:32:34.417Z",
+      "sleep_end_utc": "2026-11-08T19:41:52.944Z",
       "sleep_duration_min": 286.7711,
       "stage_summary": {
-        "awake": 111.1108,
+        "awake": 120.4199,
         "light": 137.1628,
         "deep": 68.074,
         "rem": 81.5343
@@ -11735,7 +11735,7 @@
     "rhr_min": 71.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.6,
-    "readiness_avg": 78.8,
+    "readiness_avg": 78.2,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
     "steps_avg": 7746,
@@ -11743,15 +11743,15 @@
   },
   "anomalies": [
     {
-      "id": 1171,
+      "id": 1172,
       "date": "2026-11-08",
       "metric": "sleep_quality",
-      "value": 47.0,
+      "value": 21.0,
       "baseline": null,
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-08T18:38:09.424701+00:00"
+      "detected_at": "2026-11-09T01:50:12.325321+00:00"
     },
     {
       "id": 1159,
