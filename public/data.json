@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T20:05:59.222303+00:00",
+  "generated_at": "2026-11-09T21:05:58.833044+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11740,14 +11740,14 @@
       "date": "2026-11-09",
       "day_name": "Mon",
       "short_date": "11/9",
-      "readiness": 93.0,
-      "readiness_hrv_delta": 5.668814941470473,
-      "readiness_rhr_delta": -0.8571428571428612,
-      "readiness_sleep_eff": 92.46231155778895,
+      "readiness": 76.0,
+      "readiness_hrv_delta": 6.352755491253463,
+      "readiness_rhr_delta": -1.8571428571428612,
+      "readiness_sleep_eff": 54.63993536725229,
       "readiness_training_load": 234.0,
-      "readiness_contrib_hrv": 11.337629882940945,
-      "readiness_contrib_rhr": 1.7142857142857224,
-      "readiness_contrib_sleep": 0.0,
+      "readiness_contrib_hrv": 12.705510982506922,
+      "readiness_contrib_rhr": 3.7142857142857224,
+      "readiness_contrib_sleep": -20.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 4.9,
       "sleep_efficiency": 54.6,
@@ -11772,11 +11772,11 @@
       "spo2_avg": 95.9,
       "spo2_min": 93.6,
       "spo2_max": 98.4,
-      "steps": 1355,
-      "active_kcal": 83.866423,
+      "steps": 1581,
+      "active_kcal": 97.267183,
       "cardio_min": 0,
       "fat_burn_min": 3.0,
-      "distance_km": 0.96,
+      "distance_km": 1.11,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -11793,15 +11793,15 @@
     "rhr_min": 71.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.5,
-    "readiness_avg": 78.4,
+    "readiness_avg": 77.9,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7657,
+    "steps_avg": 7665,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 1226,
+      "id": 1230,
       "date": "2026-11-09",
       "metric": "sleep_efficiency",
       "value": 80.0,
@@ -11809,7 +11809,7 @@
       "deviation_pct": 0.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-09T19:58:10.516871+00:00"
+      "detected_at": "2026-11-09T21:02:10.134925+00:00"
     },
     {
       "id": 1223,
