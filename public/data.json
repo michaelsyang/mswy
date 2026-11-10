@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T14:05:58.816666+00:00",
+  "generated_at": "2026-11-10T15:05:58.769707+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11803,22 +11803,22 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 1.8,
-      "sleep_efficiency": 71.7,
-      "sleep_deep_min": 12.8464,
-      "sleep_rem_min": 11.8456,
-      "sleep_light_min": 81.5668,
+      "sleep_hours": 2.8,
+      "sleep_efficiency": 79.8,
+      "sleep_deep_min": 19.5196,
+      "sleep_rem_min": 40.6284,
+      "sleep_light_min": 105.6694,
       "sleep_awake_min": 42.0417,
       "sleep_start_pt": "02:06",
-      "sleep_end_pt": "04:34",
+      "sleep_end_pt": "05:33",
       "sleep_start_utc": "2026-11-10T10:06:06.025Z",
-      "sleep_end_utc": "2026-11-10T12:34:23.745Z",
-      "sleep_duration_min": 106.2588,
+      "sleep_end_utc": "2026-11-10T13:33:57.165Z",
+      "sleep_duration_min": 165.8174,
       "stage_summary": {
         "awake": 42.0417,
-        "light": 81.5668,
-        "deep": 12.8464,
-        "rem": 11.8456
+        "light": 105.6694,
+        "deep": 19.5196,
+        "rem": 40.6284
       },
       "data_quality": "short_no_hr_only_session",
       "hrv": null,
@@ -11855,18 +11855,18 @@
   },
   "anomalies": [
     {
-      "id": 1299,
+      "id": 1307,
       "date": "2026-11-10",
       "metric": "sleep_quality",
-      "value": 106.2588,
+      "value": 165.8174,
       "baseline": null,
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-10T13:51:09.093210+00:00"
+      "detected_at": "2026-11-10T14:55:09.500382+00:00"
     },
     {
-      "id": 1298,
+      "id": 1306,
       "date": "2026-11-10",
       "metric": "sleep_efficiency",
       "value": 80.0,
@@ -11874,7 +11874,7 @@
       "deviation_pct": 0.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-10T13:51:09.063324+00:00"
+      "detected_at": "2026-11-10T14:55:09.467309+00:00"
     },
     {
       "id": 1271,
