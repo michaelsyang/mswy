@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T12:06:00.546937+00:00",
+  "generated_at": "2026-11-10T13:05:58.751267+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11803,19 +11803,24 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": null,
-      "sleep_hours": null,
-      "sleep_efficiency": null,
-      "sleep_deep_min": null,
+      "sleep_hours": 0.8,
+      "sleep_efficiency": 52.2,
+      "sleep_deep_min": 6.5067,
       "sleep_rem_min": null,
-      "sleep_light_min": null,
-      "sleep_awake_min": null,
-      "sleep_start_pt": null,
-      "sleep_end_pt": null,
-      "sleep_start_utc": null,
-      "sleep_end_utc": null,
-      "sleep_duration_min": null,
-      "stage_summary": {},
-      "data_quality": null,
+      "sleep_light_min": 39.3583,
+      "sleep_awake_min": 42.0417,
+      "sleep_start_pt": "02:06",
+      "sleep_end_pt": "03:34",
+      "sleep_start_utc": "2026-11-10T10:06:06.025Z",
+      "sleep_end_utc": "2026-11-10T11:34:00.235Z",
+      "sleep_duration_min": 45.865,
+      "stage_summary": {
+        "awake": 42.0417,
+        "light": 39.3583,
+        "deep": 6.5067,
+        "rem": null
+      },
+      "data_quality": "short_no_hr_only_session",
       "hrv": null,
       "rhr": null,
       "spo2_avg": null,
@@ -11850,7 +11855,18 @@
   },
   "anomalies": [
     {
-      "id": 1286,
+      "id": 1293,
+      "date": "2026-11-10",
+      "metric": "sleep_quality",
+      "value": 45.865,
+      "baseline": null,
+      "deviation_pct": 100.0,
+      "severity": "warning",
+      "acknowledged": 0,
+      "detected_at": "2026-11-10T13:03:08.967378+00:00"
+    },
+    {
+      "id": 1292,
       "date": "2026-11-10",
       "metric": "sleep_efficiency",
       "value": 80.0,
@@ -11858,7 +11874,7 @@
       "deviation_pct": 0.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-10T11:59:08.559820+00:00"
+      "detected_at": "2026-11-10T13:03:08.929434+00:00"
     },
     {
       "id": 1271,
@@ -12057,17 +12073,6 @@
       "severity": "warning",
       "acknowledged": 0,
       "detected_at": "2026-10-13T14:44:12.786946+00:00"
-    },
-    {
-      "id": 832,
-      "date": "2026-10-12",
-      "metric": "sleep_quality",
-      "value": 175.045,
-      "baseline": null,
-      "deviation_pct": 100.0,
-      "severity": "warning",
-      "acknowledged": 0,
-      "detected_at": "2026-10-12T17:23:13.156896+00:00"
     }
   ]
 }
