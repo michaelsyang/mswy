@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T20:05:59.409502+00:00",
+  "generated_at": "2026-11-12T21:05:58.777053+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -11913,11 +11913,11 @@
       "day_name": "Thu",
       "short_date": "11/12",
       "readiness": 100.0,
-      "readiness_hrv_delta": 12.962722431484616,
+      "readiness_hrv_delta": 7.052864008312763,
       "readiness_rhr_delta": -4.285714285714292,
-      "readiness_sleep_eff": 97.16981132075472,
+      "readiness_sleep_eff": 98.0544747081712,
       "readiness_training_load": 399.0,
-      "readiness_contrib_hrv": 20.0,
+      "readiness_contrib_hrv": 14.105728016625527,
       "readiness_contrib_rhr": 7.0,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
@@ -11944,11 +11944,11 @@
       "spo2_avg": 95.5,
       "spo2_min": 94.4,
       "spo2_max": 97.1,
-      "steps": 1597,
-      "active_kcal": 108.05862599999999,
+      "steps": 1739,
+      "active_kcal": 124.14282399999999,
       "cardio_min": 0,
       "fat_burn_min": 2.0,
-      "distance_km": 1.04,
+      "distance_km": 1.16,
       "floors": 0,
       "exercises": [
         {
@@ -11974,7 +11974,7 @@
     "readiness_avg": 78.2,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 7484,
+    "steps_avg": 7488,
     "cardio_avg": 31
   },
   "anomalies": [
