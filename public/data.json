@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T07:05:58.810588+00:00",
+  "generated_at": "2026-11-15T08:05:59.412984+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -12067,11 +12067,11 @@
       "spo2_avg": 89.5,
       "spo2_min": 86.7,
       "spo2_max": 91.5,
-      "steps": 20168,
-      "active_kcal": 1872.563108,
+      "steps": 21770,
+      "active_kcal": 1974.505208,
       "cardio_min": 64.0,
-      "fat_burn_min": 246.0,
-      "distance_km": 12.97,
+      "fat_burn_min": 248.0,
+      "distance_km": 14.28,
       "floors": 0,
       "exercises": [
         {
@@ -12118,31 +12118,79 @@
           "type": "BIKING",
           "name": "Bike",
           "calories": null
+        },
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": 68.0
         }
       ],
-      "exercise_count": 9,
+      "exercise_count": 10,
+      "hrv_cv": 16.0,
+      "hrv_range_low": 8.649,
+      "hrv_range_high": 44.5
+    },
+    {
+      "date": "2026-11-15",
+      "day_name": "Sun",
+      "short_date": "11/15",
+      "readiness": null,
+      "readiness_hrv_delta": null,
+      "readiness_rhr_delta": null,
+      "readiness_sleep_eff": null,
+      "readiness_training_load": null,
+      "readiness_contrib_hrv": null,
+      "readiness_contrib_rhr": null,
+      "readiness_contrib_sleep": null,
+      "readiness_contrib_load": null,
+      "sleep_hours": null,
+      "sleep_efficiency": null,
+      "sleep_deep_min": null,
+      "sleep_rem_min": null,
+      "sleep_light_min": null,
+      "sleep_awake_min": null,
+      "sleep_start_pt": null,
+      "sleep_end_pt": null,
+      "sleep_start_utc": null,
+      "sleep_end_utc": null,
+      "sleep_duration_min": null,
+      "stage_summary": {},
+      "data_quality": null,
+      "hrv": null,
+      "rhr": null,
+      "spo2_avg": null,
+      "spo2_min": null,
+      "spo2_max": null,
+      "steps": 0,
+      "active_kcal": 0,
+      "cardio_min": 0,
+      "fat_burn_min": 0,
+      "distance_km": 0.0,
+      "floors": 0,
+      "exercises": [],
+      "exercise_count": 0,
       "hrv_cv": 16.0,
       "hrv_range_low": 8.649,
       "hrv_range_high": 44.5
     }
   ],
   "baselines": {
-    "hrv_avg": 26.2,
+    "hrv_avg": 26.1,
     "hrv_min": 8.649,
     "hrv_max": 44.5,
-    "rhr_avg": 75.7,
-    "rhr_min": 71.0,
+    "rhr_avg": 75.8,
+    "rhr_min": 72.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.3,
-    "readiness_avg": 76.6,
+    "readiness_avg": 75.7,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 8013,
+    "steps_avg": 7876,
     "cardio_avg": 30
   },
   "anomalies": [
     {
-      "id": 1354,
+      "id": 1357,
       "date": "2026-11-14",
       "metric": "hrv",
       "value": 8.649,
@@ -12150,7 +12198,7 @@
       "deviation_pct": 44.55769230769231,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-11-15T06:58:07.593166+00:00"
+      "detected_at": "2026-11-15T07:46:08.136262+00:00"
     },
     {
       "id": 1316,
