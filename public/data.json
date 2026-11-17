@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T06:05:58.892848+00:00",
+  "generated_at": "2026-11-17T07:06:01.228399+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -12237,34 +12237,34 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": null,
-      "sleep_hours": 1.8,
-      "sleep_efficiency": 96.4,
-      "sleep_deep_min": 49.0,
-      "sleep_rem_min": 11.0,
-      "sleep_light_min": 47.0,
-      "sleep_awake_min": 4.0,
+      "sleep_hours": 5.0,
+      "sleep_efficiency": 95.3,
+      "sleep_deep_min": 89.0,
+      "sleep_rem_min": 62.0,
+      "sleep_light_min": 151.0,
+      "sleep_awake_min": 15.0,
       "sleep_start_pt": "17:13",
-      "sleep_end_pt": "19:04",
+      "sleep_end_pt": "22:30",
       "sleep_start_utc": "2026-11-17T01:13:00Z",
-      "sleep_end_utc": "2026-11-17T03:04:00Z",
-      "sleep_duration_min": 107.0,
+      "sleep_end_utc": "2026-11-17T06:30:00Z",
+      "sleep_duration_min": 302.0,
       "stage_summary": {
-        "awake": 4.0,
-        "light": 47.0,
-        "deep": 49.0,
-        "rem": 11.0
+        "awake": 15.0,
+        "light": 151.0,
+        "deep": 89.0,
+        "rem": 62.0
       },
       "data_quality": null,
-      "hrv": null,
-      "rhr": 77.0,
+      "hrv": 50.9,
+      "rhr": 75.0,
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 15657,
-      "active_kcal": 785.293977,
+      "steps": 15691,
+      "active_kcal": 788.692047,
       "cardio_min": 0,
       "fat_burn_min": 42.0,
-      "distance_km": 10.24,
+      "distance_km": 10.26,
       "floors": 0,
       "exercises": [
         {
@@ -12314,23 +12314,23 @@
         }
       ],
       "exercise_count": 9,
-      "hrv_cv": 17.6,
+      "hrv_cv": 17.7,
       "hrv_range_low": 8.649,
-      "hrv_range_high": 44.5
+      "hrv_range_high": 50.9
     }
   ],
   "baselines": {
-    "hrv_avg": 26.5,
+    "hrv_avg": 27.4,
     "hrv_min": 8.649,
-    "hrv_max": 44.5,
-    "rhr_avg": 76.1,
+    "hrv_max": 50.9,
+    "rhr_avg": 76.0,
     "rhr_min": 73.0,
     "rhr_max": 83.0,
-    "sleep_avg": 6.0,
+    "sleep_avg": 6.1,
     "readiness_avg": 76.4,
     "readiness_min": 29.0,
     "readiness_max": 100.0,
-    "steps_avg": 8546,
+    "steps_avg": 8548,
     "cardio_avg": 27
   },
   "anomalies": [
