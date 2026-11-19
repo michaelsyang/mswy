@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T00:06:00.347187+00:00",
+  "generated_at": "2026-11-19T01:05:59.926536+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -12424,8 +12424,14 @@
       "fat_burn_min": 3.0,
       "distance_km": 1.21,
       "floors": 0,
-      "exercises": [],
-      "exercise_count": 0,
+      "exercises": [
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": null
+        }
+      ],
+      "exercise_count": 1,
       "hrv_cv": 19.5,
       "hrv_range_low": 8.649,
       "hrv_range_high": 64.5
