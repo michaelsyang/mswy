@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:05:58.987591+00:00",
+  "generated_at": "2026-11-27T18:05:58.886534+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -12931,13 +12931,13 @@
       "date": "2026-11-27",
       "day_name": "Fri",
       "short_date": "11/27",
-      "readiness": 61.0,
+      "readiness": 59.0,
       "readiness_hrv_delta": null,
-      "readiness_rhr_delta": -0.5,
-      "readiness_sleep_eff": 93.25153374233128,
+      "readiness_rhr_delta": 0.5,
+      "readiness_sleep_eff": 96.08938547486034,
       "readiness_training_load": 0.0,
       "readiness_contrib_hrv": null,
-      "readiness_contrib_rhr": 1.0,
+      "readiness_contrib_rhr": -1.0,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 2.9,
@@ -12959,7 +12959,7 @@
       },
       "data_quality": null,
       "hrv": null,
-      "rhr": 75.0,
+      "rhr": 76.0,
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
