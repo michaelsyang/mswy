@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T15:05:58.739889+00:00",
+  "generated_at": "2026-11-27T16:05:58.987591+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -12959,7 +12959,7 @@
       },
       "data_quality": null,
       "hrv": null,
-      "rhr": 76.0,
+      "rhr": 75.0,
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
