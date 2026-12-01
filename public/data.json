@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:05:58.872191+00:00",
+  "generated_at": "2026-12-01T06:05:58.768112+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13189,8 +13189,8 @@
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 0,
-      "active_kcal": 0,
+      "steps": 1,
+      "active_kcal": 0.10138888888888889,
       "cardio_min": 0,
       "fat_burn_min": 0,
       "distance_km": 0.0,
