@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:05:58.741252+00:00",
+  "generated_at": "2026-12-01T09:05:58.834409+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13171,29 +13171,34 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": null,
-      "sleep_hours": null,
-      "sleep_efficiency": null,
+      "sleep_hours": 0.5,
+      "sleep_efficiency": 68.1,
       "sleep_deep_min": null,
       "sleep_rem_min": null,
-      "sleep_light_min": null,
-      "sleep_awake_min": null,
-      "sleep_start_pt": null,
-      "sleep_end_pt": null,
-      "sleep_start_utc": null,
-      "sleep_end_utc": null,
-      "sleep_duration_min": null,
-      "stage_summary": {},
+      "sleep_light_min": 32.0,
+      "sleep_awake_min": 15.0,
+      "sleep_start_pt": "02:26",
+      "sleep_end_pt": "03:13",
+      "sleep_start_utc": "2026-12-01T07:26:00Z",
+      "sleep_end_utc": "2026-12-01T08:13:00Z",
+      "sleep_duration_min": 32.0,
+      "stage_summary": {
+        "awake": 15.0,
+        "light": 32.0,
+        "deep": null,
+        "rem": null
+      },
       "data_quality": null,
       "hrv": null,
       "rhr": null,
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 12,
-      "active_kcal": 0.35247847222222217,
+      "steps": 85,
+      "active_kcal": 14.737641472222222,
       "cardio_min": 0,
-      "fat_burn_min": 0,
-      "distance_km": 0.01,
+      "fat_burn_min": 33.0,
+      "distance_km": 0.06,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -13209,14 +13214,25 @@
     "rhr_avg": 75.4,
     "rhr_min": 73.0,
     "rhr_max": 80.0,
-    "sleep_avg": 6.3,
+    "sleep_avg": 6.1,
     "readiness_avg": 77.3,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 7766,
+    "steps_avg": 7768,
     "cardio_avg": 28
   },
   "anomalies": [
+    {
+      "id": 1496,
+      "date": "2026-12-01",
+      "metric": "sleep_efficiency",
+      "value": 80.0,
+      "baseline": 80.0,
+      "deviation_pct": 0.0,
+      "severity": "warning",
+      "acknowledged": 0,
+      "detected_at": "2026-12-01T08:57:04.973328+00:00"
+    },
     {
       "id": 1493,
       "date": "2026-11-30",
@@ -13425,17 +13441,6 @@
       "severity": "warning",
       "acknowledged": 0,
       "detected_at": "2026-10-30T16:58:07.978766+00:00"
-    },
-    {
-      "id": 1042,
-      "date": "2026-10-25",
-      "metric": "hrv",
-      "value": 13.35,
-      "baseline": 14.6,
-      "deviation_pct": 8.561643835616438,
-      "severity": "warning",
-      "acknowledged": 0,
-      "detected_at": "2026-10-26T06:48:10.837904+00:00"
     }
   ]
 }
