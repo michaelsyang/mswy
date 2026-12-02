@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:05:59.010416+00:00",
+  "generated_at": "2026-12-02T21:05:58.942870+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13199,7 +13199,7 @@
       "cardio_min": 0,
       "fat_burn_min": 34.0,
       "distance_km": 9.48,
-      "floors": 0.0,
+      "floors": 9.0,
       "exercises": [
         {
           "type": "WALKING",
@@ -13246,21 +13246,21 @@
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 7.7,
-      "sleep_efficiency": 97.3,
-      "sleep_deep_min": 92.0,
-      "sleep_rem_min": 116.0,
-      "sleep_light_min": 253.0,
-      "sleep_awake_min": 13.0,
-      "sleep_start_pt": "04:05",
-      "sleep_end_pt": "11:59",
-      "sleep_start_utc": "2026-12-02T09:05:00Z",
-      "sleep_end_utc": "2026-12-02T16:59:00Z",
-      "sleep_duration_min": 461.0,
+      "sleep_efficiency": 83.4,
+      "sleep_deep_min": 97.6556,
+      "sleep_rem_min": 120.7873,
+      "sleep_light_min": 245.5694,
+      "sleep_awake_min": 92.561,
+      "sleep_start_pt": "02:58",
+      "sleep_end_pt": "12:15",
+      "sleep_start_utc": "2026-12-02T07:58:47.221Z",
+      "sleep_end_utc": "2026-12-02T17:15:20.649Z",
+      "sleep_duration_min": 464.0123,
       "stage_summary": {
-        "awake": 13.0,
-        "light": 253.0,
-        "deep": 92.0,
-        "rem": 116.0
+        "awake": 92.561,
+        "light": 245.5694,
+        "deep": 97.6556,
+        "rem": 120.7873
       },
       "data_quality": null,
       "hrv": 16.8,
@@ -13268,11 +13268,11 @@
       "spo2_avg": 96.3,
       "spo2_min": 94.1,
       "spo2_max": 99.0,
-      "steps": 1255,
-      "active_kcal": 96.57334573969597,
+      "steps": 2820,
+      "active_kcal": 203.7510336459173,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 1.08,
+      "distance_km": 2.52,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -13292,7 +13292,7 @@
     "readiness_avg": 74.8,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 7769,
+    "steps_avg": 7821,
     "cardio_avg": 24
   },
   "anomalies": [
