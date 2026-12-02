@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:05:59.778990+00:00",
+  "generated_at": "2026-12-02T17:05:58.797138+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13245,25 +13245,25 @@
       "readiness_contrib_rhr": -7.285714285714278,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 6.3,
-      "sleep_efficiency": 98.2,
-      "sleep_deep_min": 89.0,
-      "sleep_rem_min": 84.0,
-      "sleep_light_min": 204.0,
-      "sleep_awake_min": 7.0,
+      "sleep_hours": 7.4,
+      "sleep_efficiency": 98.7,
+      "sleep_deep_min": 92.0,
+      "sleep_rem_min": 120.0,
+      "sleep_light_min": 231.0,
+      "sleep_awake_min": 6.0,
       "sleep_start_pt": "04:05",
-      "sleep_end_pt": "10:29",
+      "sleep_end_pt": "11:34",
       "sleep_start_utc": "2026-12-02T09:05:00Z",
-      "sleep_end_utc": "2026-12-02T15:29:00Z",
-      "sleep_duration_min": 377.0,
+      "sleep_end_utc": "2026-12-02T16:34:00Z",
+      "sleep_duration_min": 443.0,
       "stage_summary": {
-        "awake": 7.0,
-        "light": 204.0,
-        "deep": 89.0,
-        "rem": 84.0
+        "awake": 6.0,
+        "light": 231.0,
+        "deep": 92.0,
+        "rem": 120.0
       },
       "data_quality": null,
-      "hrv": 15.6,
+      "hrv": 16.25,
       "rhr": 80.0,
       "spo2_avg": null,
       "spo2_min": null,
@@ -13276,7 +13276,7 @@
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
-      "hrv_cv": 11.0,
+      "hrv_cv": 10.9,
       "hrv_range_low": 13.5,
       "hrv_range_high": 35.0
     }
