@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:05:58.934692+00:00",
+  "generated_at": "2026-12-04T06:05:58.861735+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13332,11 +13332,11 @@
       "spo2_avg": 95.3,
       "spo2_min": 91.5,
       "spo2_max": 97.2,
-      "steps": 8832,
-      "active_kcal": 776.5366789060432,
+      "steps": 9316,
+      "active_kcal": 800.8711782115988,
       "cardio_min": 0,
       "fat_burn_min": 16.0,
-      "distance_km": 7.57,
+      "distance_km": 7.92,
       "floors": 0,
       "exercises": [
         {
@@ -13353,9 +13353,14 @@
           "type": "RACKET_SPORTS",
           "name": "Racket sports",
           "calories": 88.0
+        },
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": null
         }
       ],
-      "exercise_count": 3,
+      "exercise_count": 4,
       "hrv_cv": 9.1,
       "hrv_range_low": 13.5,
       "hrv_range_high": 31.6
@@ -13391,11 +13396,11 @@
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 0,
-      "active_kcal": 0,
+      "steps": 476,
+      "active_kcal": 34.40890022222222,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 0.0,
+      "distance_km": 0.37,
       "floors": 0,
       "exercises": [],
       "exercise_count": 0,
@@ -13415,7 +13420,7 @@
     "readiness_avg": 70.5,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 7794,
+    "steps_avg": 7826,
     "cardio_avg": 27
   },
   "anomalies": [
