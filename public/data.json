@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:05:58.969147+00:00",
+  "generated_at": "2026-12-04T01:05:59.021239+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13283,7 +13283,7 @@
       "cardio_min": 0,
       "fat_burn_min": 2.0,
       "distance_km": 4.83,
-      "floors": 9.0,
+      "floors": 13.0,
       "exercises": [
         {
           "type": "WALKING",
@@ -13332,11 +13332,11 @@
       "spo2_avg": 95.3,
       "spo2_min": 91.5,
       "spo2_max": 97.2,
-      "steps": 6368,
-      "active_kcal": 543.9307465430093,
+      "steps": 7484,
+      "active_kcal": 628.282102570787,
       "cardio_min": 0,
       "fat_burn_min": 16.0,
-      "distance_km": 5.25,
+      "distance_km": 6.22,
       "floors": 0,
       "exercises": [
         {
@@ -13348,9 +13348,14 @@
           "type": "BASKETBALL",
           "name": "Basketball",
           "calories": 65.0
+        },
+        {
+          "type": "RACKET_SPORTS",
+          "name": "Racket sports",
+          "calories": 88.0
         }
       ],
-      "exercise_count": 2,
+      "exercise_count": 3,
       "hrv_cv": 9.1,
       "hrv_range_low": 13.5,
       "hrv_range_high": 31.6
@@ -13367,7 +13372,7 @@
     "readiness_avg": 71.4,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 7902,
+    "steps_avg": 7939,
     "cardio_avg": 27
   },
   "anomalies": [
