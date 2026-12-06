@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:05:58.972934+00:00",
+  "generated_at": "2026-12-06T23:05:59.076538+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13492,13 +13492,13 @@
       "date": "2026-12-06",
       "day_name": "Sun",
       "short_date": "12/6",
-      "readiness": 52.0,
-      "readiness_hrv_delta": null,
-      "readiness_rhr_delta": 3.9285714285714306,
-      "readiness_sleep_eff": 90.85365853658537,
+      "readiness": 50.0,
+      "readiness_hrv_delta": -21.823663176675332,
+      "readiness_rhr_delta": 4.928571428571431,
+      "readiness_sleep_eff": 92.23354660099389,
       "readiness_training_load": 457.0,
-      "readiness_contrib_hrv": null,
-      "readiness_contrib_rhr": -7.857142857142861,
+      "readiness_contrib_hrv": -20.0,
+      "readiness_contrib_rhr": -9.857142857142861,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 7.1,
@@ -13508,9 +13508,9 @@
       "sleep_light_min": 258.8277,
       "sleep_awake_min": 35.869,
       "sleep_start_pt": "07:18",
-      "sleep_end_pt": "15:00",
+      "sleep_end_pt": "15:19",
       "sleep_start_utc": "2026-12-06T12:18:35.333Z",
-      "sleep_end_utc": "2026-12-06T20:00:25.252Z",
+      "sleep_end_utc": "2026-12-06T20:19:51.240Z",
       "sleep_duration_min": 425.9763,
       "stage_summary": {
         "awake": 35.869,
@@ -13524,11 +13524,11 @@
       "spo2_avg": 95.7,
       "spo2_min": 92.6,
       "spo2_max": 98.1,
-      "steps": 4959,
-      "active_kcal": 353.96715795099766,
+      "steps": 5187,
+      "active_kcal": 374.3816609232199,
       "cardio_min": 8.0,
       "fat_burn_min": 23.0,
-      "distance_km": 4.0,
+      "distance_km": 4.19,
       "floors": 0,
       "exercises": [
         {
@@ -13551,10 +13551,10 @@
     "rhr_min": 73.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.2,
-    "readiness_avg": 67.9,
+    "readiness_avg": 67.8,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 8174,
+    "steps_avg": 8181,
     "cardio_avg": 26
   },
   "anomalies": [
