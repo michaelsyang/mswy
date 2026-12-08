@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:06:01.151544+00:00",
+  "generated_at": "2026-12-08T20:06:01.390786+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13593,7 +13593,7 @@
       "cardio_min": 20.0,
       "fat_burn_min": 10.0,
       "distance_km": 9.84,
-      "floors": 1.0,
+      "floors": 6.0,
       "exercises": [
         {
           "type": "RUNNING",
@@ -13624,22 +13624,22 @@
       "readiness_contrib_rhr": -0.7142857142857224,
       "readiness_contrib_sleep": 0.0,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 6.0,
-      "sleep_efficiency": 95.0,
-      "sleep_deep_min": 80.0,
-      "sleep_rem_min": 84.0,
-      "sleep_light_min": 198.0,
-      "sleep_awake_min": 19.0,
-      "sleep_start_pt": "05:33",
-      "sleep_end_pt": "11:54",
-      "sleep_start_utc": "2026-12-08T10:33:00Z",
-      "sleep_end_utc": "2026-12-08T16:54:00Z",
-      "sleep_duration_min": 362.0,
+      "sleep_hours": 6.2,
+      "sleep_efficiency": 77.5,
+      "sleep_deep_min": 98.5989,
+      "sleep_rem_min": 69.1066,
+      "sleep_light_min": 202.1303,
+      "sleep_awake_min": 107.0743,
+      "sleep_start_pt": "04:18",
+      "sleep_end_pt": "12:15",
+      "sleep_start_utc": "2026-12-08T09:18:52.817Z",
+      "sleep_end_utc": "2026-12-08T17:15:46.575Z",
+      "sleep_duration_min": 369.8358,
       "stage_summary": {
-        "awake": 19.0,
-        "light": 198.0,
-        "deep": 80.0,
-        "rem": 84.0
+        "awake": 107.0743,
+        "light": 202.1303,
+        "deep": 98.5989,
+        "rem": 69.1066
       },
       "data_quality": null,
       "hrv": 31.05,
@@ -13647,14 +13647,20 @@
       "spo2_avg": 96.8,
       "spo2_min": 94.8,
       "spo2_max": 98.5,
-      "steps": 1525,
-      "active_kcal": 79.90601741666667,
+      "steps": 1705,
+      "active_kcal": 95.06543741666667,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 1.1,
+      "distance_km": 1.25,
       "floors": 0,
-      "exercises": [],
-      "exercise_count": 0,
+      "exercises": [
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": null
+        }
+      ],
+      "exercise_count": 1,
       "hrv_cv": 14.7,
       "hrv_range_low": 8.5,
       "hrv_range_high": 31.25
@@ -13671,7 +13677,7 @@
     "readiness_avg": 70.2,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 8065,
+    "steps_avg": 8071,
     "cardio_avg": 24
   },
   "anomalies": [
