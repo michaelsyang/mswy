@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:05:59.505834+00:00",
+  "generated_at": "2026-12-09T04:05:59.815517+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13593,7 +13593,7 @@
       "cardio_min": 20.0,
       "fat_burn_min": 10.0,
       "distance_km": 9.84,
-      "floors": 8.0,
+      "floors": 9.0,
       "exercises": [
         {
           "type": "RUNNING",
@@ -13615,14 +13615,14 @@
       "date": "2026-12-08",
       "day_name": "Tue",
       "short_date": "12/8",
-      "readiness": 99.0,
+      "readiness": 89.0,
       "readiness_hrv_delta": 55.57970930703142,
       "readiness_rhr_delta": 0.3571428571428612,
-      "readiness_sleep_eff": 95.01312335958005,
+      "readiness_sleep_eff": 77.5483261939724,
       "readiness_training_load": 364.0,
       "readiness_contrib_hrv": 20.0,
       "readiness_contrib_rhr": -0.7142857142857224,
-      "readiness_contrib_sleep": 0.0,
+      "readiness_contrib_sleep": -9.935565074703467,
       "readiness_contrib_load": 0.0,
       "sleep_hours": 6.2,
       "sleep_efficiency": 77.5,
@@ -13647,20 +13647,25 @@
       "spo2_avg": 96.8,
       "spo2_min": 94.8,
       "spo2_max": 98.5,
-      "steps": 3924,
-      "active_kcal": 199.7242904597689,
+      "steps": 6773,
+      "active_kcal": 297.17274378271486,
       "cardio_min": 0,
       "fat_burn_min": 0,
-      "distance_km": 3.0,
+      "distance_km": 5.33,
       "floors": 0,
       "exercises": [
         {
           "type": "WALKING",
           "name": "Walk",
           "calories": null
+        },
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": null
         }
       ],
-      "exercise_count": 1,
+      "exercise_count": 2,
       "hrv_cv": 14.7,
       "hrv_range_low": 8.5,
       "hrv_range_high": 31.25
@@ -13674,10 +13679,10 @@
     "rhr_min": 73.0,
     "rhr_max": 83.0,
     "sleep_avg": 6.3,
-    "readiness_avg": 70.2,
+    "readiness_avg": 69.9,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 8145,
+    "steps_avg": 8240,
     "cardio_avg": 24
   },
   "anomalies": [
