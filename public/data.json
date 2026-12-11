@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:06:00.180263+00:00",
+  "generated_at": "2026-12-11T22:05:59.630633+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13764,7 +13764,7 @@
       "cardio_min": 0,
       "fat_burn_min": 9.0,
       "distance_km": 5.02,
-      "floors": 2.0,
+      "floors": 9.0,
       "exercises": [
         {
           "type": "WALKING",
@@ -13790,34 +13790,34 @@
       "readiness_contrib_rhr": null,
       "readiness_contrib_sleep": null,
       "readiness_contrib_load": 0.0,
-      "sleep_hours": 2.5,
+      "sleep_hours": 4.0,
       "sleep_efficiency": 76.9,
-      "sleep_deep_min": 8.2677,
-      "sleep_rem_min": 20.687,
-      "sleep_light_min": 123.9221,
-      "sleep_awake_min": 46.0458,
+      "sleep_deep_min": 48.3861,
+      "sleep_rem_min": 32.6111,
+      "sleep_light_min": 156.6293,
+      "sleep_awake_min": 71.5711,
       "sleep_start_pt": "08:47",
-      "sleep_end_pt": "12:06",
+      "sleep_end_pt": "13:56",
       "sleep_start_utc": "2026-12-11T13:47:33.790Z",
-      "sleep_end_utc": "2026-12-11T17:06:28.776Z",
-      "sleep_duration_min": 152.8768,
+      "sleep_end_utc": "2026-12-11T18:56:45.113Z",
+      "sleep_duration_min": 237.6265,
       "stage_summary": {
-        "awake": 46.0458,
-        "light": 123.9221,
-        "deep": 8.2677,
-        "rem": 20.687
+        "awake": 71.5711,
+        "light": 156.6293,
+        "deep": 48.3861,
+        "rem": 32.6111
       },
-      "data_quality": "short_no_hr_only_session",
+      "data_quality": null,
       "hrv": null,
       "rhr": null,
       "spo2_avg": null,
       "spo2_min": null,
       "spo2_max": null,
-      "steps": 5433,
-      "active_kcal": 317.73858855337124,
-      "cardio_min": 0,
-      "fat_burn_min": 10.0,
-      "distance_km": 4.82,
+      "steps": 6488,
+      "active_kcal": 419.78671966448235,
+      "cardio_min": 2.0,
+      "fat_burn_min": 21.0,
+      "distance_km": 5.91,
       "floors": 0,
       "exercises": [
         {
@@ -13848,12 +13848,12 @@
     "readiness_avg": 66.4,
     "readiness_min": 15.0,
     "readiness_max": 100.0,
-    "steps_avg": 8522,
-    "cardio_avg": 22
+    "steps_avg": 8557,
+    "cardio_avg": 20
   },
   "anomalies": [
     {
-      "id": 1552,
+      "id": 1553,
       "date": "2026-12-11",
       "metric": "sleep_quality",
       "value": 152.8768,
@@ -13861,7 +13861,7 @@
       "deviation_pct": 100.0,
       "severity": "warning",
       "acknowledged": 0,
-      "detected_at": "2026-12-11T20:53:10.878514+00:00"
+      "detected_at": "2026-12-11T21:09:08.667830+00:00"
     },
     {
       "id": 1550,
