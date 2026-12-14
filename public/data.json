@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:05:24.656184+00:00",
+  "generated_at": "2026-12-14T23:05:25.035957+00:00",
   "days": [
     {
       "date": "2026-04-05",
@@ -13914,8 +13914,8 @@
       "sleep_rem_min": 82.0,
       "sleep_light_min": 180.0,
       "sleep_awake_min": 6.0,
-      "sleep_start_pt": "10:59",
-      "sleep_end_pt": "16:50",
+      "sleep_start_pt": "07:59",
+      "sleep_end_pt": "13:50",
       "sleep_start_utc": "2026-12-13T15:59:00Z",
       "sleep_end_utc": "2026-12-13T21:50:00Z",
       "sleep_duration_min": 345.0,
@@ -13931,14 +13931,20 @@
       "spo2_avg": 96.2,
       "spo2_min": 92.6,
       "spo2_max": 98.4,
-      "steps": 6718,
-      "active_kcal": 683.0222014259426,
+      "steps": 8399,
+      "active_kcal": 768.9444165648315,
       "cardio_min": 0,
-      "fat_burn_min": 13.0,
-      "distance_km": 5.56,
+      "fat_burn_min": 28.0,
+      "distance_km": 6.47,
       "floors": 0.0,
-      "exercises": [],
-      "exercise_count": 0,
+      "exercises": [
+        {
+          "type": "WALKING",
+          "name": "Walk",
+          "calories": 187.0
+        }
+      ],
+      "exercise_count": 1,
       "hrv_cv": 9.5,
       "hrv_range_low": 8.5,
       "hrv_range_high": 31.05
@@ -13951,7 +13957,7 @@
       "readiness_hrv_delta": 12.045060658578855,
       "readiness_rhr_delta": 0.0,
       "readiness_sleep_eff": 98.19277108433735,
-      "readiness_training_load": 0.0,
+      "readiness_training_load": 187.0,
       "readiness_contrib_hrv": 20.0,
       "readiness_contrib_rhr": 0.0,
       "readiness_contrib_sleep": 0.0,
@@ -13962,8 +13968,8 @@
       "sleep_rem_min": 41.0,
       "sleep_light_min": 234.0,
       "sleep_awake_min": 6.0,
-      "sleep_start_pt": "06:19",
-      "sleep_end_pt": "11:51",
+      "sleep_start_pt": "03:19",
+      "sleep_end_pt": "08:51",
       "sleep_start_utc": "2026-12-14T11:19:00Z",
       "sleep_end_utc": "2026-12-14T16:51:00Z",
       "sleep_duration_min": 326.0,
@@ -13979,20 +13985,14 @@
       "spo2_avg": 95.3,
       "spo2_min": 93.8,
       "spo2_max": 96.7,
-      "steps": 4616,
-      "active_kcal": 359.91028673396534,
+      "steps": 2772,
+      "active_kcal": 173.23278080535565,
       "cardio_min": 0,
-      "fat_burn_min": 21.0,
-      "distance_km": 3.37,
+      "fat_burn_min": 7.0,
+      "distance_km": 2.23,
       "floors": 0,
-      "exercises": [
-        {
-          "type": "WALKING",
-          "name": "Walk",
-          "calories": 187.0
-        }
-      ],
-      "exercise_count": 1,
+      "exercises": [],
+      "exercise_count": 0,
       "hrv_cv": 8.2,
       "hrv_range_low": 8.5,
       "hrv_range_high": 31.05
@@ -14009,7 +14009,7 @@
     "readiness_avg": 68.7,
     "readiness_min": 43.0,
     "readiness_max": 100.0,
-    "steps_avg": 8093,
+    "steps_avg": 8087,
     "cardio_avg": 13
   },
   "anomalies": [
